@@ -1,6 +1,6 @@
-Datheon Python Programming Internship
 
-This repository contains my Python internship tasks for Datheon
+
+This repository contains my Python tasks I leaned on my own
 
 Task 1: Hangman Word Guessing Game
 Stores a random word from list of words
